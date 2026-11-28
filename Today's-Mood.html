@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Today's Mood</title>
+  <link rel="stylesheet" href="Today's-Mood.css">
+</head>
+
+<body>
+  <h1>Today's Mood</h1>
+
+  <h2>今の気分は？</h2>
+  <p>あなたの今の気持ちを教えてね</p>
+
+  <!--気分選択-->
+<div>
+    <button class="mood-button" value="最高！">最高！</button>
+    <button class="mood-button" value="良い感じ！">良い感じ！</button>
+    <button class="mood-button" value="ふつう">ふつう</button>
+    <button class="mood-button" value="微妙…">微妙…</button>
+    <button class="mood-button" value="しんどい…">しんどい…</button>
+</div>
+
+  <!--チェック欄-->
+  <button id="check-button" class="check-button">
+    気分をチェックする
+  </button>
+
+  <!--結果表示欄-->
+  <div id="result-area"></div>
+  <!--ラッキーカラー表示欄-->
+<div id="color-area"></div>
+
+  <script src="Today's-Mood.js"></script>
+</body>
+</html>
